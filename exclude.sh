@@ -15,8 +15,9 @@
 # Time Machine exclusions are system settings. Safe to re-run.
 #
 # Folder list from a post by @kenn on X.
-# Script by Shobhit. Follow my work: https://shobhit.me
-#                    and on X:        https://x.com/nullbytes00
+# Made by Shobhit. I build small, fast Mac apps.
+# See what I'm making: https://shobhit.me
+# Follow along on X:   https://x.com/nullbytes00
 
 # Everything lives in main(), called on the last line, so a half-downloaded
 # script never runs.
@@ -55,7 +56,8 @@ main() {
         echo "Folders (relative to your home folder):"
         printf '  ~/%s\n' "${FOLDERS[@]}"
         echo ""
-        echo "Made by Shobhit: https://shobhit.me, https://x.com/nullbytes00"
+        echo "Made by Shobhit. I build small, fast Mac apps."
+        echo "See what I'm making at https://shobhit.me, follow along at https://x.com/nullbytes00"
         return 0 ;;
       *) die "Unknown option: $arg (try --help)" ;;
     esac
@@ -100,9 +102,9 @@ main() {
 
 credits() {
   say ""
-  say "${DIM}Made by Shobhit. Follow my work:${RESET}"
-  say "  ${BOLD}https://shobhit.me${RESET}"
-  say "  ${BOLD}https://x.com/nullbytes00${RESET}"
+  say "Made by Shobhit. I build small, fast Mac apps."
+  say "  See what I'm making:  ${BOLD}https://shobhit.me${RESET}"
+  say "  Follow along on X:    ${BOLD}https://x.com/nullbytes00${RESET}"
 }
 
 # ---------- output ----------
