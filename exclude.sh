@@ -17,7 +17,7 @@
 # Folder list from a post by @kenn on X.
 # Made by Shobhit. I build small, fast Mac apps.
 # See what I'm making: https://shobhit.me
-# Follow along on X:   https://x.com/nullbytes00
+# Follow my work on X: https://x.com/nullbytes00
 
 # Everything lives in main(), called on the last line, so a half-downloaded
 # script never runs.
@@ -57,7 +57,7 @@ main() {
         printf '  ~/%s\n' "${FOLDERS[@]}"
         echo ""
         echo "Made by Shobhit. I build small, fast Mac apps."
-        echo "See what I'm making at https://shobhit.me, follow along at https://x.com/nullbytes00"
+        echo "See what I'm making at https://shobhit.me, follow my work at https://x.com/nullbytes00"
         return 0 ;;
       *) die "Unknown option: $arg (try --help)" ;;
     esac
@@ -104,7 +104,7 @@ credits() {
   say ""
   say "Made by Shobhit. I build small, fast Mac apps."
   say "  See what I'm making:  ${BOLD}https://shobhit.me${RESET}"
-  say "  Follow along on X:    ${BOLD}https://x.com/nullbytes00${RESET}"
+  say "  Follow my work on X:  ${BOLD}https://x.com/nullbytes00${RESET}"
 }
 
 # ---------- output ----------
