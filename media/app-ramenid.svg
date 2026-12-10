@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <title>RamenID</title>
+  <defs>
+    <mask id="noodles" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="400">
+      <rect width="400" height="400" rx="92" fill="#fff"/>
+      <g fill="none" stroke="#000" stroke-width="44">
+        <path d="M-600 257.85H-7.67A72 72 0 0 0 55.91 219.65L135.72 69.55A308 308 0 0 1 407.67 -93.85H1000"/>
+        <path d="M-600 375.85H-7.67A190 190 0 0 0 160.09 275.05L239.91 124.95A190 190 0 0 1 407.67 24.15H1000"/>
+        <path d="M-600 493.85H-7.67A308 308 0 0 0 264.28 330.45L344.09 180.35A72 72 0 0 1 407.67 142.15H1000"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="400" height="400" rx="92" fill="#000"/>
+  <rect width="400" height="400" fill="#C3F073" mask="url(#noodles)"/>
+</svg>
